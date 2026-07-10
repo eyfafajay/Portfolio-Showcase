@@ -118,7 +118,7 @@ The private source code repository is connected to Vercel for deployment. Any ap
 
 # Repository Privacy Notice
 
-![Portfolio Repository](assets/screenshots/0_portfolio-github-repo.png)
+![Portfolio Repository](screenshots/0_portfolio-github-repo.png)
 
 This repository does **not** include the actual source code, application logic, project files, environment variables, configuration files, package files, or private implementation details.
 
@@ -132,7 +132,7 @@ The following items are intentionally excluded:
 - Private assets
 - Deployment settings
 
-![Portfolio Website Demo Link](assets/demo/demo-link.txt)
+![Portfolio Website Demo Link](demo/demo-link.txt)
 
 For demo access, collaboration, or code review requests, please contact me directly.
 
