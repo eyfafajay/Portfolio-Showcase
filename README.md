@@ -3,7 +3,7 @@
 ![Status](https://img.shields.io/badge/status-Completed-success)
 ![Platform](https://img.shields.io/badge/platform-Web-purple)
 ![Framework](https://img.shields.io/badge/framework-Next.js-blue)
-![Language](https://img.shields.io/badge/language-TypeScript-pinkGlow)
+![Language](https://img.shields.io/badge/language-TypeScript-magenta)
 ![Styling](https://img.shields.io/badge/styling-Tailwind%20CSS-38BDF8)
 ![Hosting](https://img.shields.io/badge/hosting-Vercel-black)
 ![License](https://img.shields.io/badge/license-Private-lightgrey)
