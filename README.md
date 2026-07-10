@@ -132,7 +132,7 @@ The following items are intentionally excluded:
 - Private assets
 - Deployment settings
 
-![Portfolio Website Demo Link](demo/demo-link.txt)
+▶️ [View Demo](DEMO.md)
 
 For demo access, collaboration, or code review requests, please contact me directly.
 
