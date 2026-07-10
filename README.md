@@ -21,7 +21,7 @@ The design uses a modern dark visual style with purple-magenta glow effects, cya
 
 # Live Demo
 
-- Portfolio Website: [Add your portfolio link here](https://portfolio-website-two-alpha-96.vercel.app/)
+- Portfolio Website: [View My Portfolio Website](https://portfolio-website-two-alpha-96.vercel.app/)
 
 ---
 
@@ -170,7 +170,7 @@ If you find a typo, broken link, missing screenshot, or have general feedback ab
 
 - GitHub: [@eyfafajay](https://github.com/eyfafajay)
 - Email: [ffarhanah03@gmail.com](mailto:ffarhanah03@gmail.com)
-- Portfolio: [Add your portfolio link here](https://portfolio-website-two-alpha-96.vercel.app/)
+- Portfolio: [View My Portfolio Website](https://portfolio-website-two-alpha-96.vercel.app/)
 
 ---
 
