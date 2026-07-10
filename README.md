@@ -13,19 +13,19 @@
 
 ---
 
-# Overview
+## Overview
 
 This portfolio website was created to showcase my software engineering journey, selected projects, internship experience, achievements, certificates, skills, and contact information.
 
 The design uses a modern dark visual style with purple-magenta glow effects, cyan accents, glassmorphism cards, responsive layouts, and a clean personal branding structure. It is designed to be accessible, recruiter-friendly, and easy to navigate across desktop and mobile devices.
 
-# Live Demo
+## Live Demo
 
 - Portfolio Website: [View My Portfolio Website](https://portfolio-website-two-alpha-96.vercel.app/)
 
 ---
 
-# System Architecture
+## System Architecture
 
 The portfolio website follows a frontend-based architecture using Next.js, React, TypeScript, and Tailwind CSS. The live website is deployed using Vercel, while GitHub is used for version control. This public repository only contains showcase documentation, screenshots, architecture visuals, and demo references.
 
@@ -33,7 +33,7 @@ The portfolio website follows a frontend-based architecture using Next.js, React
 
 ---
 
-# Preview
+## Preview
 
 ## Hero Section
 
@@ -59,7 +59,7 @@ The portfolio website follows a frontend-based architecture using Next.js, React
 
 ---
 
-# Portfolio Sections
+## Portfolio Sections
 
 - Hero introduction
 - About me
@@ -72,7 +72,7 @@ The portfolio website follows a frontend-based architecture using Next.js, React
 
 ---
 
-# Featured Content
+## Featured Content
 
 - **Echozy AAC Platform** — Final Year Project for stroke patients with communication impairments
 - **MediEase** — Healthcare appointment and medical record system mobile application
@@ -84,7 +84,7 @@ The portfolio website follows a frontend-based architecture using Next.js, React
 
 ---
 
-# Key Features
+## Key Features
 
 - Responsive design for desktop, tablet, and mobile devices
 - Modern hero section with scrolling tagline banner
@@ -99,7 +99,7 @@ The portfolio website follows a frontend-based architecture using Next.js, React
 
 ---
 
-# Tech Stack
+## Tech Stack
 
 - Next.js
 - React
@@ -110,13 +110,13 @@ The portfolio website follows a frontend-based architecture using Next.js, React
 
 ---
 
-# Deployment Overview
+## Deployment Overview
 
 The private source code repository is connected to Vercel for deployment. Any approved update pushed to the private repository can trigger a new Vercel deployment. This public showcase repository is maintained separately for documentation and portfolio viewing purposes only.
 
 ---
 
-# Repository Privacy Notice
+## Repository Privacy Notice
 
 ![Portfolio Repository](screenshots/0_portfolio-github-repo.png)
 
@@ -138,7 +138,7 @@ For demo access, collaboration, or code review requests, please contact me direc
 
 ---
 
-# Suggested Repository Structure
+## Suggested Repository Structure
 
 ```text
 Portfolio-Showcase/
@@ -160,13 +160,13 @@ Portfolio-Showcase/
 
 ---
 
-# Issue and Feedback
+## Issue and Feedback
 
 If you find a typo, broken link, missing screenshot, or have general feedback about the showcase, you may open an issue using the provided issue template.
 
 ---
 
-# Connect With Me
+## Connect With Me
 
 - GitHub: [@eyfafajay](https://github.com/eyfafajay)
 - Email: [ffarhanah03@gmail.com](mailto:ffarhanah03@gmail.com)
@@ -174,7 +174,7 @@ If you find a typo, broken link, missing screenshot, or have general feedback ab
 
 ---
 
-# License
+## License
 
 This project showcase is shared for portfolio and demonstration purposes only.  
 All rights reserved. The source code remains private.
